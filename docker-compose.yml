@@ -1,0 +1,9 @@
+version: "3"
+services:
+  web:
+    build: .
+    container_name: upload-lab
+    ports:
+      - "3000:80"
+    volumes:
+      - ./src:/var/www/html
